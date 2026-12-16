@@ -1,0 +1,18 @@
+name: Feedback or suggestion
+description: Share an idea, ask a question or suggest a change.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** Anyone can read your GitHub username, title, answers and replies. You can write in English or German. Search [existing issues](https://github.com/getbentul/Bentul/issues) first.
+
+        **Öffentlich sichtbar.** Dein GitHub-Name und alle Beiträge sind öffentlich. Bitte keine persönlichen Daten, E-Mail-Adressen, Dateinamen, Screenshots, Protokolle oder vertraulichen Informationen veröffentlichen.
+
+        Use fictional examples. Leave out personal details, email addresses, file names, screenshots, logs and confidential information. Never post security vulnerabilities or private requests here.
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What would you like to share?
+      description: Describe your workflow or question using an example without identifying details.
+    validations:
+      required: true
