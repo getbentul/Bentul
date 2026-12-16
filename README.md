@@ -2,6 +2,8 @@
 
 <p align="center"><a href="https://github.com/getbentul/Bentul/releases"><strong>Releases</strong></a>　·　<a href="https://github.com/getbentul/Bentul/issues/new/choose">Feedback</a>　·　<a href="https://youtube.com/shorts/VHkZtwDfsiw">Watch the demo</a>　·　<a href="https://www.youtube.com/@getbentul">YouTube channel ↗</a></p>
 
+<p align="center"><a href="https://getbentul.github.io/Bentul/impressum/">Impressum / Legal notice</a>　·　<a href="https://getbentul.github.io/Bentul/datenschutz/">Datenschutz / Privacy</a></p>
+
 Bentul is a window manager for the Mac menu bar. Gather your windows on one display, spread them across your desk, or send the active window to the next screen.
 
 ## Keyboard shortcuts
