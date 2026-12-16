@@ -1,0 +1,42 @@
+name: Report a bug
+description: Report unexpected window behavior or a problem using Bentul.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** Anyone can read your GitHub username, title, answers and replies. You can write in English or German. Search [existing issues](https://github.com/getbentul/Bentul/issues) first.
+
+        **Öffentlich sichtbar.** Dein GitHub-Name und alle Beiträge sind öffentlich. Bitte keine persönlichen Daten, E-Mail-Adressen, Dateinamen, Screenshots, Protokolle oder vertraulichen Informationen veröffentlichen.
+
+        Use fictional examples. Leave out personal details, email addresses, file names, screenshots, logs and confidential information. Never post security vulnerabilities or private requests here.
+  - type: input
+    id: version
+    attributes:
+      label: Bentul version
+      description: Shown at the bottom of the Bentul menu.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: e.g. macOS 15.4
+  - type: dropdown
+    id: displays
+    attributes:
+      label: Number of displays
+      options:
+        - One
+        - Two
+        - Three or more
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      placeholder: Open two empty windows, then press Control + Option + Command + Up.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
