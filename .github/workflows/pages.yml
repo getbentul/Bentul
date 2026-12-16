@@ -1,0 +1,38 @@
+name: Publish Bentul notices
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['pages/**', '.github/workflows/pages.yml']
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.repository == 'getbentul/Bentul'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render static pages
+        env:
+          IMPRINT_POSTAL_ADDRESS: ${{ secrets.IMPRINT_POSTAL_ADDRESS }}
+        run: python3 pages/render.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
