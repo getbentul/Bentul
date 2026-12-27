@@ -32,6 +32,16 @@ Repeat the same shortcut with ↑ or ↓ to restore the previous layout. For ↑
 
 Bentul supports English, German, French and Spanish.
 
+## Support Bentul
+
+Bentul is free to use. Every feature is available without a subscription or a contribution.
+
+<!-- funding:start -->
+**Annual goal · €120** to cover the Apple Developer membership and payment processing fees. Membership would let us sign future releases with Developer ID and submit them to Apple for notarization.
+
+Buy Me a Coffee is not active yet. In the meantime, [tell us how Bentul works on your displays](https://github.com/getbentul/Bentul/issues/new/choose).
+<!-- funding:end -->
+
 ## Feedback and privacy
 
 [Report a bug or suggest a change](https://github.com/getbentul/Bentul/issues/new/choose) through GitHub Issues. You can write in English or German. **Your GitHub username, report and replies are public.** Leave out names, email addresses, file paths, screenshots, logs and confidential information. Please do not use public issues for private requests or security reports.
