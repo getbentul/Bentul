@@ -19,6 +19,14 @@ Hold <kbd>⌃ Control</kbd> + <kbd>⌥ Option</kbd> + <kbd>⌘ Command</kbd> and
 
 Repeat the same shortcut with ↑ or ↓ to restore the previous layout. For ↑, keep the pointer on the same display. The modifier keys are fixed in version 1.7.6.
 
+## License and terms of use
+
+Bentul is a free hobby project I develop in my spare time with no intention of making a profit. All features are free. Financial support is entirely optional and gives no extra benefits.
+
+You may use Bentul privately or at work and modify it for your own use only. You may share only the complete, unmodified original installer, free of charge, with the license and credit to the original project. You may not distribute modified versions or sell copies.
+
+**Before downloading**, read the [Freeware license and terms of use / Lizenz und Nutzungsbedingungen](./LICENSE), including the beta and liability terms. Save your work before testing the beta.
+
 ## Installing the beta
 
 **Apple silicon (M1 or later) · macOS 14 Sonoma or later**
@@ -32,11 +40,9 @@ Repeat the same shortcut with ↑ or ↓ to restore the previous layout. For ↑
 
 The interface in Bentul 1.7.6 is in German. Updates are manual.
 
-## Support Bentul
-
-Bentul is free to use. Every feature is available without a subscription or a contribution.
-
 ## Feedback and privacy
+
+[Report a security issue privately / Sicherheitsproblem vertraulich melden](./SECURITY.md)
 
 [Report a bug or suggest a change](https://github.com/getbentul/Bentul/issues/new/choose) through GitHub Issues. You can write in English or German. **Your GitHub username, report and replies are public.** Leave out names, email addresses, file paths, screenshots, logs and confidential information. Please do not use public issues for private requests or security reports.
 
