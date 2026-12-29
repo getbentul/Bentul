@@ -21,7 +21,7 @@ Repeat the same shortcut with ↑ or ↓ to restore the previous layout. For ↑
 
 ## License and terms of use
 
-Bentul is a free hobby project I develop in my spare time with no intention of making a profit. All features are free. Financial support is entirely optional and gives no extra benefits.
+Bentul is a free hobby project I develop in my spare time with no intention of making a profit. All features are free. If you enjoy Bentul, you can [buy me a coffee](https://buymeacoffee.com/getbentul). Support is entirely voluntary and gives no extra benefits.
 
 You may use Bentul privately or at work and modify it for your own use only. You may share only the complete, unmodified original installer, free of charge, with the license and credit to the original project. You may not distribute modified versions or sell copies.
 
@@ -34,7 +34,7 @@ You may use Bentul privately or at work and modify it for your own use only. You
 > [!IMPORTANT]
 > Apple has not notarized this beta. macOS may block the first launch. Review [Apple’s guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the download.
 
-1. Download and open **Bentul-1.7.6-arm64.dmg** from [Releases](https://github.com/getbentul/Bentul/releases) and drag Bentul into **Applications**.
+1. Download and open the **.dmg** for the most recent build from [Releases](https://github.com/getbentul/Bentul/releases) and drag Bentul into **Applications**.
 2. Launch Bentul. If macOS cannot verify the developer, review the warning under **System Settings → Privacy & Security**.
 3. Enable Bentul under **Privacy & Security → Accessibility** so it can move and resize windows.
 
