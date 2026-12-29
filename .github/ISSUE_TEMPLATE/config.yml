@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Security report / Sicherheitsmeldung
+    url: https://github.com/getbentul/Bentul/security/policy
+    about: Report security concerns privately. Bitte melde Sicherheitsprobleme vertraulich.
