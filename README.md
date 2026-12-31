@@ -17,7 +17,7 @@ Hold <kbd>⌃ Control</kbd> + <kbd>⌥ Option</kbd> + <kbd>⌘ Command</kbd> and
 | <kbd>←</kbd> | Move the active window to the display on the left. |
 | <kbd>→</kbd> | Move the active window to the display on the right. |
 
-Repeat the same shortcut with ↑ or ↓ to restore the previous layout. For ↑, keep the pointer on the same display. The modifier keys are fixed in version 1.7.6.
+Repeat the same shortcut with ↑ or ↓ to restore the previous layout. For ↑, keep the pointer on the same display. In 1.7.7 Beta 1, use the pencil to change your modifier keys. Open settings to choose light, dark or system appearance, an accent color and window spacing from 0 to 50 px.
 
 ## License and terms of use
 
@@ -34,11 +34,11 @@ You may use Bentul privately or at work and modify it for your own use only. You
 > [!IMPORTANT]
 > Apple has not notarized this beta. macOS may block the first launch. Review [Apple’s guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the download.
 
-1. Download and open the **.dmg** for the most recent build from [Releases](https://github.com/getbentul/Bentul/releases) and drag Bentul into **Applications**.
+1. Quit any previous version. Download and open **Bentul-1.7.7-beta.1.dmg** from [Bentul 1.7.7 Beta 1](https://github.com/getbentul/Bentul/releases/tag/v1.7.7-beta.1) and drag Bentul into **Applications**.
 2. Launch Bentul. If macOS cannot verify the developer, review the warning under **System Settings → Privacy & Security**.
 3. Enable Bentul under **Privacy & Security → Accessibility** so it can move and resize windows.
 
-The interface in Bentul 1.7.6 is in German. Updates are manual.
+Bentul 1.7.7 Beta 1 (build 69) supports German, English, French and Spanish. Updates are manual.
 
 ## Feedback and privacy
 
@@ -46,6 +46,6 @@ The interface in Bentul 1.7.6 is in German. Updates are manual.
 
 [Report a bug or suggest a change](https://github.com/getbentul/Bentul/issues/new/choose) through GitHub Issues. You can write in English or German. **Your GitHub username, report and replies are public.** Leave out names, email addresses, file paths, screenshots, logs and confidential information. Please do not use public issues for private requests or security reports.
 
-Bentul uses macOS Accessibility to move and resize windows. Bentul 1.7.6 handles window layouts in memory and registers four keyboard shortcuts with macOS. It does not record typed text or send window data to the developer. You can revoke access under System Settings → Privacy & Security → Accessibility.
+Bentul uses macOS Accessibility to move and resize windows. Bentul keeps layouts in memory and saves preferences on your Mac. When you select fn, it checks key codes and modifiers system-wide on your Mac to recognize your shortcuts. Choose a combination without fn to disable this filter. See [local processing and system logs](https://getbentul.github.io/Bentul/datenschutz/#en). It does not record typed text or send window data to the developer. You can revoke access under System Settings → Privacy & Security → Accessibility.
 
 The feedback link opens GitHub in your browser. Bentul does not attach diagnostics or submit an issue for you. GitHub hosts this page and processes issue submissions. Videos open on YouTube. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Google Privacy Policy](https://policies.google.com/privacy).
